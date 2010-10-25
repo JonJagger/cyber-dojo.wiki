@@ -1,5 +1,5 @@
 Welcome to the cyberdojo wiki!
 
-A CyberDojo server lives at <a href="http://www.cyber-dojo.com">http://www.cyber-dojo.com</a>.
+A live online CyberDojo coding dojo server lives at <a href="http://www.cyber-dojo.com">http://www.cyber-dojo.com</a>.
 <br/>
 More CyberDojo information lives at <a href="http://jonjagger.blogspot.com/p/cyberdojo.html">http://jonjagger.blogspot.com/p/cyberdojo.html</a>
