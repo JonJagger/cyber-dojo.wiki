@@ -11,8 +11,7 @@ A TurnKey Linux CyberDojo server image lives at
 <a href="http://dl.dropbox.com/u/22404698/TurnKey-CyberDojo-20110610.ova">http://dl.dropbox.com/u/22404698/TurnKey-CyberDojo-20110610.ova</a>
 <br/>
 TurnKey installation instructions live at
-<a href="http://www.jaggersoft.com/CyberDojoTurnKeyLinuxVirtualBoxserverimageInstructions.pdf">
-http://www.jaggersoft.com/CyberDojoTurnKeyLinuxVirtualBoxserverimageInstructions.pdf</a>
+<a href="http://www.jaggersoft.com/CyberDojoTurnKeyLinuxVirtualBoxserverimageInstructions.pdf">http://www.jaggersoft.com/CyberDojoTurnKeyLinuxVirtualBoxserverimageInstructions.pdf</a>
 <br/>
 More CyberDojo information lives at
 <a href="http://jonjagger.blogspot.com/p/cyberdojo.html">http://jonjagger.blogspot.com/p/cyberdojo.html</a>
