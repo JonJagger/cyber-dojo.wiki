@@ -1,13 +1,13 @@
 Welcome to CyberDojo!
 
-CyberDojo is for doing deliberate software practice. 
+CyberDojo is for doing <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html">deliberate software practice</a>. 
 You write your code and tests inside a browser! 
 A CyberDojo session is great for learning about tdd, team dynamics, and software development in general. 
 <br/>
 A live online CyberDojo coding dojo server lives at
 <a href="http://www.cyber-dojo.com">http://www.cyber-dojo.com</a>.
 The connection to this server is not great, please do <em>not</em> rely on it being up. 
-If you need a reliable server install VirtualBox and download the TurnKey image.
+If you need a reliable server install <a href="http://www.virtualbox.org/">VirtualBox</a> and download the TurnKey image.
 <br/>
 A TurnKey Linux CyberDojo server VirtualBox image lives at
 <a href="http://dl.dropbox.com/u/22404698/TurnKey-CyberDojo-20110610.ova">http://dl.dropbox.com/u/22404698/TurnKey-CyberDojo-20110610.ova</a>
