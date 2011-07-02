@@ -6,7 +6,7 @@ A CyberDojo session is great for learning about tdd, team dynamics, and software
 <br/>
 A live online CyberDojo coding dojo server lives at
 <a href="http://www.cyber-dojo.com">http://www.cyber-dojo.com</a>.
-This connection to this server is not great, please do <em>not</em> rely on it being up. 
+The connection to this server is not great, please do <em>not</em> rely on it being up. 
 If you need a reliable server install VirtualBox and download the TurnKey image.
 <br/>
 A TurnKey Linux CyberDojo server VirtualBox image lives at
