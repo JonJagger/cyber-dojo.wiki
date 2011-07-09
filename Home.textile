@@ -1,6 +1,6 @@
 Welcome to CyberDojo!
 
-CyberDojo is for doing <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html" target="_blank">deliberate software practice</a>. 
+CyberDojo is for doing <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html" target="_blank">deliberate software team practice</a>. 
 You write your code and tests inside a browser! 
 A CyberDojo session is great for learning about tdd, team dynamics, and software development in general. 
 <br/>
