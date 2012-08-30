@@ -1,12 +1,12 @@
-Welcome to CyberDojo!
+Welcome to Cyber-Dojo!
 
-CyberDojo is where software teams do <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html" target="_blank">deliberate practice</a>. 
+Cyber-Dojo is where software teams do <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html" target="_blank">deliberate practice</a>. 
 You write your code and tests inside a browser! 
-A CyberDojo session is great for learning about tdd, team dynamics, and software development in general. 
+A Cyber-Dojo session is great for learning about tdd, team dynamics, and software development in general. 
 <br/>
-A live online CyberDojo coding dojo server lives at <a href="http://cyber-dojo.com" target="_blank">http://cyber-dojo.com</a>.
-You can also build your own server. Simply install VirtualBox and download the TurnKey Linux CyberDojo server image.
+A live online Cyber-Dojo coding dojo server lives at <a href="http://cyber-dojo.com" target="_blank">http://cyber-dojo.com</a>.
+You can also build your own server. Simply install VirtualBox and download the TurnKey Linux Cyber-Dojo server image.
 Read the <a href="https://github.com/JonJagger/cyberdojo/blob/master/readme.txt">readme.txt</a> file for the details.
 <br/>
-More CyberDojo information lives at
+More Cyber-Dojo information lives at
 <a href="http://jonjagger.blogspot.com/p/cyber-dojo_17.html" target="_blank">http://jonjagger.blogspot.com/p/cyber-dojo_17.html</a>
