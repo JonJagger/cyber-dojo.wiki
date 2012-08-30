@@ -9,4 +9,4 @@ You can also build your own server. Simply install VirtualBox and download the T
 Read the <a href="https://github.com/JonJagger/cyberdojo/blob/master/readme.txt">readme.txt</a> file for the details.
 <br/>
 More CyberDojo information lives at
-<a href="http://jonjagger.blogspot.com/p/cyberdojo.html" target="_blank">http://jonjagger.blogspot.com/p/cyber-dojo_17.html</a>
+<a href="http://jonjagger.blogspot.com/p/cyber-dojo_17.html" target="_blank">http://jonjagger.blogspot.com/p/cyber-dojo_17.html</a>
