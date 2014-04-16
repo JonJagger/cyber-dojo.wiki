@@ -6,7 +6,7 @@ A cyber-dojo session is great for learning about tdd, team dynamics, and softwar
 <br/>
 A live online cyber-dojo coding dojo server lives at <a href="http://cyber-dojo.org" target="_blank">http://cyber-dojo.org</a>.
 You can also build your own server. 
-Read the <a href="https://github.com/JonJagger/cyberdojo/blob/master/readme.txt" target="_blank">readme.txt</a> file for the details.
+Read the <a href="https://github.com/JonJagger/cyberdojo/blob/master/README.md" target="_blank">README.md</a> file for the details.
 <br/>
 More cyber-dojo information lives at
 <a href="http://jonjagger.blogspot.co.uk/p/cyber-dojo_2380.html" target="_blank">http://jonjagger.blogspot.co.uk/p/cyber-dojo_2380.html</a>
