@@ -5,7 +5,7 @@ You write your code and tests inside a browser!
 A cyber-dojo session is great for learning about tdd, team dynamics, and software development in general. 
 <br/>
 A live online cyber-dojo coding dojo server lives at <a href="http://cyber-dojo.org" target="_blank">http://cyber-dojo.org</a>.
-You can <a href="http://blog.cyber-dojo.org/2014/09/setting-up-your-own-cyber-dojo-server.html">also build your own server</a>. 
+You can <a href="http://blog.cyber-dojo.org/2016/03/running-your-own-cyber-dojo-server.html">also build your own server</a>. 
 <br/>
 More cyber-dojo information lives at
 <a href="http://blog.cyber-dojo.org/" target="_blank">http://blog.cyber-dojo.org/</a>
