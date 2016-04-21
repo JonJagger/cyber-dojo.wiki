@@ -1,3 +1,4 @@
+Hi. I'm <a href="http://jonjagger.blogspot.co.uk/">Jon Jagger</a>
 Welcome to cyber-dojo!
 
 cyber-dojo is where software teams do <a href="http://jonjagger.blogspot.com/2011/02/deliberate-practice.html" target="_blank">deliberate practice</a>. 
